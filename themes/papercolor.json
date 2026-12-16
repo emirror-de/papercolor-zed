@@ -8,10 +8,9 @@
             "appearance": "light",
             "style": {
                 "background": "#eeeeee",
-                "foreground": "#444444",
 
                 "text": "#444444",
-                "text.muted": "#878787",
+                "text.muted": "#626262",
                 "text.placeholder": "#bcbcbc",
                 "text.disabled": "#bcbcbc",
                 "text.accent": "#005f87",
@@ -46,29 +45,15 @@
                 "icon.placeholder": "#bcbcbc",
                 "icon.accent": "#005f87",
 
-                "status_bar.background": "#eeeeee",
-                "vim.mode.text": "#e4e4e4",
-                "vim.normal.foreground": "#e4e4e4",
-                "vim.visual.foreground": "#eeeeee",
-                "vim.visual_line.foreground": "#eeeeee",
-                "vim.visual_block.foreground": "#eeeeee",
-                "vim.insert.foreground": "#eeeeee",
-                "vim.replace.foreground": "#eeeeee",
-                "vim.normal.background": "#005f87",
-                "vim.visual.background": "#0087af",
-                "vim.visual_line.background": "#0087af",
-                "vim.visual_block.background": "#0087af",
-                "vim.insert.background": "#008700",
-                "vim.replace.background": "#af0000",
+                "status_bar.background": "#e4e4e4",
 
                 "title_bar.background": "#eeeeee",
                 "title_bar.inactive_background": "#d0d0d0",
-                "title_bar.inactive_foreground": "#444444",
                 "toolbar.background": "#eeeeee",
 
-                "tab_bar.background": "#e4e4e4",
-                "tab.inactive_background": "#d0d0d0",
-                "tab.active_background": "#eeeeee",
+                "tab_bar.background": "#dbe5e8",
+                "tab.inactive_background": "#cbe0e6",
+                "tab.active_background": "#e4e4e4",
 
                 "search.match_background": "#ffff5f",
 
@@ -101,6 +86,7 @@
                 "editor.indent_guide": "#d0d0d0",
                 "editor.indent_guide_active": "#878787",
 
+                "editor.document_highlight.bracket_background": "#c6c6c6",
                 "editor.document_highlight.read_background": "#0087af20",
                 "editor.document_highlight.write_background": "#0087af30",
 
@@ -166,32 +152,34 @@
                     {
                         "cursor": "#005f87",
                         "background": "#005f8720",
-                        "selection": "#0087af40"
+                        "selection": "#0087af55"
                     }
                 ],
 
-                "editor.selection.background": "#0087af",
-                "editor.selection.foreground": "#eeeeee",
+
                 "panel.indent_guide": "#d0d0d0",
                 "panel.indent_guide_active": "#878787",
                 "panel.indent_guide_hover": "#e4e4e4",
 
                 "syntax": {
-                    "attribute": { "color": "#008700" },
+                    "attribute": { "color": "#0087af", "font_weight": 700 },
+                    "attribute.jsx": { "color": "#d70087" },
                     "boolean": { "color": "#008700", "font_weight": 700 },
                     "comment": { "color": "#878787", "font_style": "italic" },
                     "comment.doc": { "color": "#878787", "font_style": "italic" },
                     "constant": { "color": "#d75f00" },
+                    "constant.builtin": { "color": "#8700af", "font_weight": 700 },
                     "constructor": { "color": "#005faf", "font_weight": 700 },
                     "embedded": { "color": "#444444" },
                     "emphasis": { "font_style": "italic" },
                     "emphasis.strong": { "font_weight": 700 },
                     "enum": { "color": "#d70087", "font_weight": 700 },
                     "function": { "color": "#444444" },
+                    "function.special": { "color": "#5f8700", "font_weight": 700 },
                     "hint": { "color": "#00af5f", "font_weight": 700 },
-                    "keyword": { "color": "#005faf" },
+                    "keyword": { "color": "#d70087" },
                     "label": { "color": "#005faf" },
-                    "link_text": { "color": "#005faf", "font_style": "italic" },
+                    "link_text": { "color": "#d70087" },
                     "link_uri": { "color": "#005faf" },
                     "number": { "color": "#d75f00" },
                     "operator": { "color": "#0087af" },
@@ -199,6 +187,7 @@
                     "preproc": { "color": "#005faf" },
                     "primary": { "color": "#444444" },
                     "property": { "color": "#444444" },
+                    "property.json_key": { "color": "#005faf" },
                     "punctuation": { "color": "#0087af" },
                     "punctuation.bracket": { "color": "#0087af" },
                     "punctuation.delimiter": { "color": "#0087af" },
@@ -209,12 +198,13 @@
                     "string.regex": { "color": "#5f8700" },
                     "string.special": { "color": "#8700af" },
                     "string.special.symbol": { "color": "#af0000" },
-                    "tag": { "color": "#008700" },
+                    "tag": { "color": "#8700af" },
                     "text.literal": { "color": "#5f8700" },
-                    "title": { "color": "#878787" },
+                    "title": { "color": "#d70087", "font_weight": 700 },
                     "type": { "color": "#d70087", "font_weight": 700 },
+                    "type.interface": { "color": "#005faf", "font_weight": 700 },
                     "variable": { "color": "#005f87" },
-                    "variable.special": { "color": "#8700af" },
+                    "variable.special": { "color": "#d75f00" },
                     "variant": { "color": "#008700" }
                 },
 
@@ -247,10 +237,9 @@
             "appearance": "dark",
             "style": {
                 "background": "#1c1c1c",
-                "foreground": "#d0d0d0",
 
                 "text": "#d0d0d0",
-                "text.muted": "#808080",
+                "text.muted": "#bcbcbc",
                 "text.placeholder": "#585858",
                 "text.disabled": "#585858",
                 "text.accent": "#5f8787",
@@ -285,30 +274,15 @@
                 "icon.placeholder": "#585858",
                 "icon.accent": "#5f8787",
 
-                "status_bar.background": "#1c1c1c",
-
-                "vim.mode.text": "#1c1c1c",
-                "vim.normal.foreground": "#1c1c1c",
-                "vim.visual.foreground": "#000000",
-                "vim.visual_line.foreground": "#000000",
-                "vim.visual_block.foreground": "#000000",
-                "vim.insert.foreground": "#1c1c1c",
-                "vim.replace.foreground": "#1c1c1c",
-                "vim.normal.background": "#5f8787",
-                "vim.visual.background": "#8787af",
-                "vim.visual_line.background": "#8787af",
-                "vim.visual_block.background": "#8787af",
-                "vim.insert.background": "#5faf00",
-                "vim.replace.background": "#af005f",
+                "status_bar.background": "#3a3a3a",
 
                 "title_bar.background": "#1c1c1c",
                 "title_bar.inactive_background": "#3a3a3a",
-                "title_bar.inactive_foreground": "#bcbcbc",
                 "toolbar.background": "#1c1c1c",
 
                 "tab_bar.background": "#262626",
                 "tab.inactive_background": "#585858",
-                "tab.active_background": "#1c1c1c",
+                "tab.active_background": "#005f5f",
 
                 "search.match_background": "#00875f",
 
@@ -341,6 +315,7 @@
                 "editor.indent_guide": "#303030",
                 "editor.indent_guide_active": "#808080",
 
+                "editor.document_highlight.bracket_background": "#4e4e4e",
                 "editor.document_highlight.read_background": "#8787af20",
                 "editor.document_highlight.write_background": "#8787af30",
 
@@ -406,32 +381,34 @@
                     {
                         "cursor": "#c6c6c6",
                         "background": "#c6c6c620",
-                        "selection": "#8787af40"
+                        "selection": "#8787af55"
                     }
                 ],
 
-                "editor.selection.background": "#8787af",
-                "editor.selection.foreground": "#000000",
+
                 "panel.indent_guide": "#303030",
                 "panel.indent_guide_active": "#808080",
                 "panel.indent_guide_hover": "#3a3a3a",
 
                 "syntax": {
-                    "attribute": { "color": "#d7af00" },
+                    "attribute": { "color": "#5fafd7", "font_weight": 700 },
+                    "attribute.jsx": { "color": "#afd700" },
                     "boolean": { "color": "#d7af00", "font_weight": 700 },
                     "comment": { "color": "#808080", "font_style": "italic" },
                     "comment.doc": { "color": "#808080", "font_style": "italic" },
                     "constant": { "color": "#ff5faf" },
+                    "constant.builtin": { "color": "#af87d7", "font_weight": 700 },
                     "constructor": { "color": "#00afaf", "font_weight": 700 },
                     "embedded": { "color": "#d0d0d0" },
                     "emphasis": { "font_style": "italic" },
                     "emphasis.strong": { "font_weight": 700 },
                     "enum": { "color": "#afd700", "font_weight": 700 },
                     "function": { "color": "#d0d0d0" },
+                    "function.special": { "color": "#d7af5f", "font_weight": 700 },
                     "hint": { "color": "#ff8700", "font_weight": 700 },
-                    "keyword": { "color": "#00afaf" },
+                    "keyword": { "color": "#afd700" },
                     "label": { "color": "#00afaf" },
-                    "link_text": { "color": "#00afaf", "font_style": "italic" },
+                    "link_text": { "color": "#afd700" },
                     "link_uri": { "color": "#00afaf" },
                     "number": { "color": "#ff5faf" },
                     "operator": { "color": "#5fafd7" },
@@ -439,6 +416,7 @@
                     "preproc": { "color": "#00afaf" },
                     "primary": { "color": "#d0d0d0" },
                     "property": { "color": "#d0d0d0" },
+                    "property.json_key": { "color": "#00afaf" },
                     "punctuation": { "color": "#5fafd7" },
                     "punctuation.bracket": { "color": "#5fafd7" },
                     "punctuation.delimiter": { "color": "#5fafd7" },
@@ -449,12 +427,13 @@
                     "string.regex": { "color": "#d7af5f" },
                     "string.special": { "color": "#af87d7" },
                     "string.special.symbol": { "color": "#af005f" },
-                    "tag": { "color": "#d7af00" },
+                    "tag": { "color": "#af87d7" },
                     "text.literal": { "color": "#d7af5f" },
-                    "title": { "color": "#808080" },
+                    "title": { "color": "#afd700", "font_weight": 700 },
                     "type": { "color": "#afd700", "font_weight": 700 },
+                    "type.interface": { "color": "#00afaf", "font_weight": 700 },
                     "variable": { "color": "#d7875f" },
-                    "variable.special": { "color": "#af87d7" },
+                    "variable.special": { "color": "#ff5faf" },
                     "variant": { "color": "#d7af00" }
                 },
 

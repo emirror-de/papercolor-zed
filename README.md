@@ -88,7 +88,7 @@ The dark variant features:
 - **Foreground**: `#444444` (Dark gray text)
 - **Accent**: `#005f87` (Deep blue)
 - **String**: `#5f8700` (Olive green)
-- **Keyword**: `#005faf` (Blue)
+- **Keyword**: `#d70087` (Magenta, from Vim's `Statement` group)
 - **Number**: `#d75f00` (Orange)
 - **Type**: `#d70087` (Magenta)
 - **Comment**: `#878787` (Muted gray)
@@ -98,10 +98,16 @@ The dark variant features:
 - **Foreground**: `#d0d0d0` (Light gray text)
 - **Accent**: `#5f8787` (Muted teal)
 - **String**: `#d7af5f` (Golden yellow)
-- **Keyword**: `#00afaf` (Cyan)
+- **Keyword**: `#afd700` (Lime green, from Vim's `Statement` group)
 - **Number**: `#ff5faf` (Pink)
 - **Type**: `#afd700` (Lime green)
 - **Comment**: `#808080` (Muted gray)
+
+### Differences from Vim
+
+Both variants use the default RGB palettes in `papercolor-theme/colors/PaperColor.vim`, including the exact 16-color terminal palettes. Zed's Tree-sitter captures don't map one-to-one to Vim highlight groups: where a grammar uses one capture for several kinds of keywords, the theme uses Vim's `Statement` color. Both variants italicize regular and documentation comments.
+
+Zed uses its existing text colors on tabs, the status bar, and editor selections rather than letting this theme set a separate foreground for each. The port uses lighter or darker PaperColor-derived backgrounds for legibility, and a translucent version of Vim's `Visual` color so syntax stays visible under a selection.
 
 ## Contributing
 
