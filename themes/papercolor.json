@@ -79,7 +79,7 @@
                 "editor.line_number": "#b2b2b2",
                 "editor.active_line_number": "#af5f00",
 
-                "editor.invisible": "#bcbcbc",
+                "editor.invisible": "#6c6c6c",
 
                 "editor.wrap_guide": "#d0d0d080",
                 "editor.active_wrap_guide": "#d0d0d0",
@@ -308,7 +308,7 @@
                 "editor.line_number": "#585858",
                 "editor.active_line_number": "#ffff00",
 
-                "editor.invisible": "#585858",
+                "editor.invisible": "#3B3B3A",
 
                 "editor.wrap_guide": "#30303080",
                 "editor.active_wrap_guide": "#303030",
